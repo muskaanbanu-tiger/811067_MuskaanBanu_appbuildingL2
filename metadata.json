@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "Live meteorological dashboard and rule-based planning assistant powered by Open-Meteo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
